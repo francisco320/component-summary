@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Results summary component</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <main class="results-summary">
+      <section class="result flexbox">
+        <h2>Your Result</h2>
+        <div class="score">
+          <span class="score-value">76</span>
+          <span class="score-max">of 100</span>
+        </div>
+        <div class="description">
+          <h3>Great</h3>
+          <p>
+            You scored higher than 65% of the people who have taken these tests.
+          </p>
+        </div>
+      </section>
+      <section class="summary flexbox">
+        <h2 class="summary-title">Summary</h2>
+        <ul>
+          <li class="point reaction">
+            <div class="titles">
+              <span
+                ><img
+                  src="assets/images/icon-reaction.svg"
+                  alt="Reaction logotype"
+              /></span>
+              <span class="category1">Reaction</span>
+            </div>
+            <span class="score-point"
+              >80 / <span class="hundre">100</span></span
+            >
+          </li>
+          <li class="point memory">
+            <div class="titles">
+              <span
+                ><img src="assets/images/icon-memory.svg" alt="Memory logotype"
+              /></span>
+              <span class="category2">Memory</span>
+            </div>
+            <span class="score-point"
+              >92 / <span class="hundre">100</span></span
+            >
+          </li>
+          <li class="point verbal">
+            <div class="titles">
+              <span
+                ><img src="assets/images/icon-verbal.svg" alt="verbal logotype"
+              /></span>
+              <span class="category3">Verbal</span>
+            </div>
+            <span class="score-point"
+              >61 / <span class="hundre">100</span></span
+            >
+          </li>
+          <li class="point visual">
+            <div class="titles">
+              <span
+                ><img
+                  src="assets/images/icon-visual.svg"
+                  alt=" Visual logotype"
+              /></span>
+              <span class="category4">Visual</span>
+            </div>
+            <span class="score-point"
+              >72 / <span class="hundre">100</span></span
+            >
+          </li>
+        </ul>
+        <button type="button">Continue</button>
+      </section>
+    </main>
+  </body>
+</html>
